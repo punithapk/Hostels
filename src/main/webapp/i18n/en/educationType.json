@@ -1,0 +1,9 @@
+{
+  "hostelsApp": {
+    "EducationType": {
+      "null": "",
+      "STUDENT": "STUDENT",
+      "WORKING": "WORKING"
+    }
+  }
+}

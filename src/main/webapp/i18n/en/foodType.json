@@ -1,0 +1,9 @@
+{
+  "hostelsApp": {
+    "FoodType": {
+      "null": "",
+      "VEG": "VEG",
+      "NONVEG": "NONVEG"
+    }
+  }
+}

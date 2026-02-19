@@ -1,0 +1,76 @@
+enum FoodType { VEG, NONVEG }
+enum FoodStatus { WITH_FOOD, WITHOUT_FOOD }
+enum EducationType { STUDENT, WORKING }
+enum PaymentMethod { ONLINE, OFFLINE, UPI, CASH }
+
+entity Tenant {
+  hostelName String required
+  ownerName String required
+  contactEmail String required
+  contactPhone String
+  address String
+  subscriptionPlan String
+  active Boolean required
+}
+
+entity Room {
+  roomNumber String required
+  capacity Integer required
+  occupied Integer
+  floor Integer
+}
+
+entity Student {
+  studentName String required
+  lastName String required
+  mailId String required
+  phoneNumber String required
+  admissionDate LocalDate required
+  foodType FoodType required
+  foodStatus FoodStatus required
+  educationType EducationType required
+  active Boolean required
+}
+
+entity Payment {
+  amount Long required
+  paymentDate LocalDate required
+  paymentMethod PaymentMethod required
+  remarks String
+}
+
+entity Complaint {
+  title String required
+  description String required
+  status String required
+  createdDate LocalDate required
+}
+
+entity Attendance {
+  date LocalDate required
+  present Boolean required
+}
+
+entity Visitor {
+  visitorName String required
+  visitDate LocalDate required
+}
+
+relationship ManyToOne {
+
+  Room{tenant required} to Tenant
+  Student{tenant required} to Tenant
+  Payment{tenant required} to Tenant
+  Complaint{tenant required} to Tenant
+  Attendance{tenant required} to Tenant
+  Visitor{tenant required} to Tenant
+
+  Student{room} to Room
+  Payment{student required} to Student
+  Complaint{student required} to Student
+  Attendance{student required} to Student
+  Visitor{student required} to Student
+}
+
+paginate Student, Room, Payment, Complaint, Visitor with pagination
+

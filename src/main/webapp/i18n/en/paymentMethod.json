@@ -1,0 +1,11 @@
+{
+  "hostelsApp": {
+    "PaymentMethod": {
+      "null": "",
+      "ONLINE": "ONLINE",
+      "OFFLINE": "OFFLINE",
+      "UPI": "UPI",
+      "CASH": "CASH"
+    }
+  }
+}

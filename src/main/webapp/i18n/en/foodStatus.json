@@ -1,0 +1,9 @@
+{
+  "hostelsApp": {
+    "FoodStatus": {
+      "null": "",
+      "WITH_FOOD": "WITH_FOOD",
+      "WITHOUT_FOOD": "WITHOUT_FOOD"
+    }
+  }
+}

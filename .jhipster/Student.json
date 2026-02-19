@@ -1,0 +1,74 @@
+{
+  "annotations": {
+    "changelogDate": "20260218153515"
+  },
+  "applications": "*",
+  "fields": [
+    {
+      "fieldName": "studentName",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "lastName",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "mailId",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "phoneNumber",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "admissionDate",
+      "fieldType": "LocalDate",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "foodType",
+      "fieldType": "FoodType",
+      "fieldValidateRules": ["required"],
+      "fieldValues": "VEG,NONVEG"
+    },
+    {
+      "fieldName": "foodStatus",
+      "fieldType": "FoodStatus",
+      "fieldValidateRules": ["required"],
+      "fieldValues": "WITH_FOOD,WITHOUT_FOOD"
+    },
+    {
+      "fieldName": "educationType",
+      "fieldType": "EducationType",
+      "fieldValidateRules": ["required"],
+      "fieldValues": "STUDENT,WORKING"
+    },
+    {
+      "fieldName": "active",
+      "fieldType": "Boolean",
+      "fieldValidateRules": ["required"]
+    }
+  ],
+  "name": "Student",
+  "pagination": "pagination",
+  "relationships": [
+    {
+      "otherEntityName": "tenant",
+      "relationshipName": "tenant",
+      "relationshipSide": "left",
+      "relationshipType": "many-to-one",
+      "relationshipValidateRules": "required"
+    },
+    {
+      "otherEntityName": "room",
+      "relationshipName": "room",
+      "relationshipSide": "left",
+      "relationshipType": "many-to-one"
+    }
+  ],
+  "searchEngine": "no"
+}

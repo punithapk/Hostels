@@ -1,0 +1,38 @@
+{
+  "annotations": {
+    "changelogDate": "20260218153514"
+  },
+  "applications": "*",
+  "fields": [
+    {
+      "fieldName": "roomNumber",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "capacity",
+      "fieldType": "Integer",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "occupied",
+      "fieldType": "Integer"
+    },
+    {
+      "fieldName": "floor",
+      "fieldType": "Integer"
+    }
+  ],
+  "name": "Room",
+  "pagination": "pagination",
+  "relationships": [
+    {
+      "otherEntityName": "tenant",
+      "relationshipName": "tenant",
+      "relationshipSide": "left",
+      "relationshipType": "many-to-one",
+      "relationshipValidateRules": "required"
+    }
+  ],
+  "searchEngine": "no"
+}
